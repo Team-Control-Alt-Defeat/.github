@@ -25,7 +25,6 @@ We are a dedicated group of students driven to solve real-world problems. By com
 ---
 
 ### 🚀 Current Participations
-* 🤖 **Techfest 2026** - 
 
 ---
 
