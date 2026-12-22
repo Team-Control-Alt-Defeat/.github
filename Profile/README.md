@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://www.controlaltdefeat.in/">
-    <img src="https://raw.githubusercontent.com/Team-Control-Alt-Defeat/.github/main/Profile/Logo.svg" alt="Team Control Alt Defeat" width="180" />
+    <img src="https://cdn.controlaltdefeat.in/team-assets/logo/Logo.svg" alt="Team Control Alt Defeat" width="180" />
   </a>
 
   <h1>Team Control Alt Defeat</h1>
